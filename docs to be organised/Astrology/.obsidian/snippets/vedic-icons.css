@@ -1,5 +1,0 @@
-.rahu-page .nav-file-title-content::before {
-  content: "🔱";
-  margin-right: 6px;
-  color: var(--text-accent);
-}
